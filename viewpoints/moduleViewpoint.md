@@ -73,24 +73,26 @@ For greater clarity, we split the usage viewpoint into three more detailed parts
     - Equipment detail
     - List of reservations
     - List of examinations  
+    
     Equipment detail submodule is-allowed-to-use submodules:
       - List of reservations
-      - List of examinations
+      - List of examinations  
+      
     List of equipments and Equipment details submodules use:
       - Equipment Services module, concretely:
       - HTTP connector submodule, which after calls:
         - List equipments
         - Get actual state
         - Get detail information  
+        
           Those submodules then use:
             - Model module, concretely:
             - Equipment submodule, which in turn uses:
               - Data Access module, concretely:
               - Equpment gateway submodule, which then use:
                 - Database with Application data
-                - Equipment API
-              
-            
+                - Equipment API  
+                
         Equipment Services use:
           - Authorization service module, which then uses:
             - Model module, concretely:
@@ -109,26 +111,28 @@ For greater clarity, we split the usage viewpoint into three more detailed parts
 - This viewpoint shows dependencies among modules used when the user wants to get data related to the reservations:
   - UI module has following submodules:
     - List of reservations
-    - Create reservation
+    - Create reservation  
+    
     List of reservations and Create reservation submodules use:
       - Reservation Services module, concretely:
       - HTTP connector submodule, which after calls:
         - Show
-        - Create
+        - Create  
+        
         Those submodules then use:
           - Model module, concretely:
           - Reservation submodule, which in turn uses:
             - Data Access module, concretely:
             - Reservation gateway submodule, which then uses:
-              - Database with Application data
+              - Database with Application data  
+              
         Create submodule uses (by reason of the reservations are created for specific users):
           - Model module, concretely:
           - User submodule, which in turn uses:
             - Data Access module, concretely:
             - User gateway submodule that then uses:
-              - Database with Users and Roles
+              - Database with Users and Roles  
               
-            
         Reservation Services use:
           - Authorization service module, which then uses:
             - Model module, concretely:
@@ -147,22 +151,24 @@ For greater clarity, we split the usage viewpoint into three more detailed parts
 - This viewpoint shows dependencies among modules used when the user wants to get data related to the examinations:
     - UI module has following submodules:
       - List of examinations
-      - Examinations detail
+      - Examinations detail  
+      
       List of examinations and Examinations detail submodules then use:
         - Examination Services module, concretely:
         - HTTP connector submodule, which after calls:
           - List examinations
-          - Get examination detail
+          - Get examination detail  
+          
           Those submodules then use:
             - Model module, concretely:
             - Examination submodule, which in turn uses:
               - Data Access module, concretely:
               - Examination gateway, which after either:  
                 "uses":
-                  - Database with Application Data
+                  - Database with Application Data  
                 or "is-allowed-to-use":
                   - Examination gateway (in the case when data are not found in the database), which then uses: 
-                    - Equipment API
+                    - Equipment API  
                   
           Examination Services use:
             - Authorization service module, which then uses:
