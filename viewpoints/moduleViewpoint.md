@@ -21,7 +21,7 @@
 - This module processes the requests from users, performs database updates and creates responses for users 
 
 - It is divided to **Services** and **Model** sumbodules: 
-  - **Model** is used as a structure for an easy access to data for **S****ervices** 
+  - **Model** is used as a structure for an easy access to data for **Services** 
   - It has the following submodules: 
     - **Equipment** - represents the current state of equipment 
     - **Reservation** - list of reservations on the equipment 
@@ -35,24 +35,24 @@
       - **List** **equipments** 
       - **Get actual state** 
       - **Get detail** **information** 
-    - **Reservation** **services****:** 
+    - **Reservation** **services**
     - **Reservation** **API** - handles the connection to the **Presentation** 
       - **Show** 
       - **Create** 
-    - **Examination** **services****:** 
+    - **Examination** **services**
       - **Examination** **API** - handles the connection to the **Presentation** 
       - **List examinations** 
       - **Get examination detail** 
 
 ### Data Access ###
 
-- “**Data** **Providers**” module is divided into two submodules named “**Data** **Access**” and “**Data** **Sources***”*: 
+- “**Data** **Providers**” module is divided into two submodules named “**Data** **Access**” and “**Data** **Sources**”: 
   - “**Data** **Access**” submodule contains APIs that are used to comunicate with “Data Sources” submodule, namely: 
     - Reservation gateway - allows to handle data about reservations 
     - Equipment gateway - allows to handle data about equipments 
     - Examination gateway - allows to handle data about examinations 
     - User gateway - is used to authenticate user 
-  - “**Data** **Sources***”* submodule is used to persist data and consists of: 
+  - “**Data** **Sources**” submodule is used to persist data and consists of: 
     - Application Data – database that is used to store application data 
     - User, Roles - database that is used to store data about users and their roles 
     - Equipment API - allows to access data stored directly on the equipment 
