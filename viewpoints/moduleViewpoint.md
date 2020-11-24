@@ -65,6 +65,7 @@ For greater clarity, we split the usage viewpoint into three more detailed parts
 
 [PDF version](img/EquipmentUsageViewpoint.pdf)
 
+[[https://github.com/patmach/DocSwArch/tree/main/viewpoints/img/EquipmentUsageViewpoint.png|alt=EquipmentUsageViewpoint]]
 ![Image description.](img/EquipmentUsageViewpoint.png)
 
 - This viewpoint shows dependencies among modules used when the user wants to get data related to the equipment:
