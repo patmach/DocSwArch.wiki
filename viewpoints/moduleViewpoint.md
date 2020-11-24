@@ -46,6 +46,17 @@
 
 ### Data Access ###
 
+- “**Data** **Providers**” module is divided into two submodules named “**Data** **Access**” and “**Data** **Sources***”*: 
+  - “**Data** **Access**” submodule contains APIs that are used to comunicate with “Data Sources” submodule, namely: 
+    - Reservation gateway - allows to handle data about reservations 
+    - Equipment gateway - allows to handle data about equipments 
+    - Examination gateway - allows to handle data about examinations 
+    - User gateway - is used to authenticate user 
+  - “**Data** **Sources***”* submodule is used to persist data and consists of: 
+    - Application Data – database that is used to store application data 
+    - User, Roles - database that is used to store data about users and their roles 
+    - Equipment API - allows to access data stored directly on the equipment 
+
 ## Usage viewpoint ##
 
 For greater clarity, we split the usage viewpoint into three more detailed parts.
