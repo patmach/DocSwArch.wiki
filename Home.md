@@ -1,8 +1,7 @@
 # Documentation #
 ## Roadmap ##
-- obsah dokumentace
-- tabulka, jak má který stakeholder používat tuto dokumentaci
-- nejsem si jistý, jestli je tato sekce nutná (bylo to v přednášce, ale řekl bych že se to spíš týká až větších projektů)
+1. [System overview](https://github.com/patmach/DocSwArch/wiki#equipment-monitoring-system-overview)
+2. [Viewpoints](https://github.com/patmach/DocSwArch/wiki#viewpoints)
 
 ## Equipment Monitoring System overview ##
 ### Purposes of the system ###
