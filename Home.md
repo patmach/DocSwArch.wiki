@@ -2,8 +2,9 @@
 ## Roadmap ##
 1. [System overview](https://github.com/patmach/DocSwArch/wiki#equipment-monitoring-system-overview)
 2. [Viewpoints](https://github.com/patmach/DocSwArch/wiki#viewpoints)
-  2.1.[Modules](https://github.com/patmach/DocSwArch/wiki/moduleViewpoint)
-  2.2 [Component-and-Connector](https://github.com/patmach/DocSwArch/wiki/cacViewpoint)
+    2.1.[Modules](https://github.com/patmach/DocSwArch/wiki/moduleViewpoint)
+    2.2. [Component-and-Connector](https://github.com/patmach/DocSwArch/wiki/cacViewpoint)
+
 ## Equipment Monitoring System overview ##
 ### Purposes of the system ###
 Medical monitoring devices are some of the most important  pieces of equipment in a health  care  facility. Without  reliable monitoring equipment  we  could  easily miss a piece of significant  information.
