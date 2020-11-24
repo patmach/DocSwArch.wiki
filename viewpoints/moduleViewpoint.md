@@ -67,24 +67,76 @@ For greater clarity, we split the usage viewpoint into three more detailed parts
 
 ![Image description.](img/EquipmentUsageViewpoint.png)
 
-This viewpoint shows dependencies among modules used when the user wants to get data related to the equipment.
+- This viewpoint shows dependencies among modules used when the user wants to get data related to the equipment:
+  - UI module has following submodules:
+    - List of equipments
+    - Equipment detail
+    - List of reservations
+    - List of examinations  
+    Equipment detail submodule is-allowed-to-use submodules:
+      - List of reservations
+      - List of examinations
+    List of equipments and Equipment details submodules use:
+      - Equipment Services module, concretely:
+      - HTTP connector submodule, which after calls:
+        - List equipments
+        - Get actual state
+        - Get detail information  
+          Those submodules then use:
+            - Model module, concretely:
+            - Equipment submodule, which in turn uses:
+              - Data Access module, concretely:
+              - Equpment gateway submodule, which then use:
+                - Database with Application data
+                - Equipment API
+              
+            
+        Equipment Services use:
+          - Authorization service module, which then uses:
+            - Model module, concretely:
+            - User submodule, which in turn uses:
+              - Data Access module, concretely:
+              - User gateway submodule that uses:
+                - Database with Users and Roles
 
-Submodules from the UI module use the Equipment Services module, specifically the HTTP connector submodule which after ~~?calls or uses?~~ List equipments, Get actual state or Get detail information submodules. Those submodules then use the Equipment submodule in the Model module, which in turn uses the Equpment gateway submodule in the Data Access module. Equipment Services module also uses the Authorization service module, which then uses the User module. 
-
-> Information about the user can be recieved from the database containing data about users (e.g. user credentials). Information about the equipment can be recieved from the database containing data about equipment. In case when data about the related equipment is not in the database, the Data Access submodule can request them directly from the application via Equipment API.
 
 ### Reservation ###
 
 [PDF version](img/ReservationUsageViewpoint.pdf)
 
 ![Image description.](img/ReservationUsageViewpoint.png)
+              
+- This viewpoint shows dependencies among modules used when the user wants to get data related to the reservations:
+  - UI module has following submodules:
+    - List of reservations
+    - Create reservation
+    List of reservations and Create reservation submodules use:
+      - Reservation Services module, concretely:
+      - HTTP connector submodule, which after calls:
+        - Show
+        - Create
+        Those submodules then use:
+          - Model module, concretely:
+          - Reservation submodule, which in turn uses:
+            - Data Access module, concretely:
+            - Reservation gateway submodule, which then uses:
+              - Database with Application data
+        Create submodule uses (by reason of the reservations are created for specific users):
+          - Model module, concretely:
+          - User submodule, which in turn uses:
+            - Data Access module, concretely:
+            - User gateway submodule that then uses:
+              - Database with Users and Roles
+              
+            
+        Reservation Services use:
+          - Authorization service module, which then uses:
+            - Model module, concretely:
+            - User submodule that then uses:
+              - Data Access module, concretely:
+              - User gateway submodule that uses:
+                - Database with Users and Roles
 
-This viewpoint shows dependencies among modules used when the user wants to get data related to the reservations. It has basically the same structure as the viewpoint above. 
-
-Submodules from the UI module use the Reservation Services module, specifically the HTTP connector submodule which after ~~?calls or uses?~~ Show or Create submodules, which then use the Reservation submodule in the Model module, which in turn uses the Reservation gateway submodule in the Data Access module. The Create module also ~~"is-allowed-to-use" or uses~~ the User submodule in the Model module (because the reservations are created for specific users). Reservation Services module also uses the Authorization service module, which then uses the User module.
-
-> The Reservation Services provides two functions – one which shows current reservations for given equipment and another which allows the creation of new reservations 
-> The Create service is also the only one which directly interact with the User model because the reservations are created for specific users. 
 
 ### Examination ###
 
@@ -92,8 +144,31 @@ Submodules from the UI module use the Reservation Services module, specifically 
 
 ![Image description.](img/ExaminationUsageViewpoint.png)
 
-This viewpoint shows dependencies among modules used when the user wants to get data related to the examinations. 
+- This viewpoint shows dependencies among modules used when the user wants to get data related to the examinations:
+    - UI module has following submodules:
+      - List of examinations
+      - Examinations detail
+      List of examinations and Examinations detail submodules then use:
+        - Examination Services module, concretely:
+        - HTTP connector submodule, which after calls:
+          - List examinations
+          - Get examination detail
+          Those submodules then use:
+            - Model module, concretely:
+            - Examination submodule, which in turn uses:
+              - Data Access module, concretely:
+              - Examination gateway, which after either:  
+                "uses":
+                  - Database with Application Data
+                or "is-allowed-to-use":
+                  - Examination gateway (in the case when data are not found in the database), which then uses: 
+                    - Equipment API
+                  
+          Examination Services use:
+            - Authorization service module, which then uses:
+              - Model module, concretely:
+              - User submodule, which in turn uses:
+                - Data Access module, concretely:
+                - User gateway submodule that uses:
+                  - Database with Users and Roles
 
-Submodules from the UI module use the Examination Services module, specifically the HTTP connector submodule which after ~~?calls or uses?~~ List examinations, Get or Get examination detail submodules. Those submodules then use the Examination submodule in the Model module, which in turn uses the Examination gateway submodule, which "is-allowed-to-use" the Equipment gateway (in the case when data are not found in the database). Examination Services module also uses the Authorization service module, which then uses the User module. 
-
-> Public API sends request to appropriate examination service. Services work with model for examination and user through an Authorization service. User information will be got through user gateway from external database. Examination data will be got through examination gateway from application database. If examination detail cannot be yet found in the application database, data access layer will connect to Equipment API through Equipment gateway. 
