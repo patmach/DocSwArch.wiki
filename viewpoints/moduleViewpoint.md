@@ -74,11 +74,11 @@ For greater clarity, we split the usage viewpoint into three more detailed parts
     - List of reservations
     - List of examinations  
     
-    Equipment detail submodule is-allowed-to-use submodules:
+    - Equipment detail submodule is-allowed-to-use submodules:
       - List of reservations
       - List of examinations  
       
-    List of equipments and Equipment details submodules use:
+    - List of equipments and Equipment details submodules use:
       - Equipment Services module, concretely:
       - HTTP connector submodule, which after calls:
         - List equipments
@@ -93,7 +93,7 @@ For greater clarity, we split the usage viewpoint into three more detailed parts
                 - Database with Application data
                 - Equipment API  
                 
-        Equipment Services use:
+        - Equipment Services use:
           - Authorization service module, which then uses:
             - Model module, concretely:
             - User submodule, which in turn uses:
@@ -113,7 +113,7 @@ For greater clarity, we split the usage viewpoint into three more detailed parts
     - List of reservations
     - Create reservation  
     
-    List of reservations and Create reservation submodules use:
+    - List of reservations and Create reservation submodules use:
       - Reservation Services module, concretely:
       - HTTP connector submodule, which after calls:
         - Show
@@ -126,14 +126,14 @@ For greater clarity, we split the usage viewpoint into three more detailed parts
             - Reservation gateway submodule, which then uses:
               - Database with Application data  
               
-        Create submodule uses (by reason of the reservations are created for specific users):
+        - Create submodule uses (by reason of the reservations are created for specific users):
           - Model module, concretely:
           - User submodule, which in turn uses:
             - Data Access module, concretely:
             - User gateway submodule that then uses:
               - Database with Users and Roles  
               
-        Reservation Services use:
+        - Reservation Services use:
           - Authorization service module, which then uses:
             - Model module, concretely:
             - User submodule that then uses:
@@ -153,7 +153,7 @@ For greater clarity, we split the usage viewpoint into three more detailed parts
       - List of examinations
       - Examinations detail  
       
-      List of examinations and Examinations detail submodules then use:
+      - List of examinations and Examinations detail submodules then use:
         - Examination Services module, concretely:
         - HTTP connector submodule, which after calls:
           - List examinations
@@ -170,7 +170,7 @@ For greater clarity, we split the usage viewpoint into three more detailed parts
                   - Examination gateway (in the case when data are not found in the database), which then uses: 
                     - Equipment API  
                   
-          Examination Services use:
+          - Examination Services use:
             - Authorization service module, which then uses:
               - Model module, concretely:
               - User submodule, which in turn uses:
