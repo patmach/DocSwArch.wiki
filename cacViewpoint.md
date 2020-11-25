@@ -49,7 +49,7 @@
 
 ![Data Access part of C&C viewpoint](https://github.com/patmach/DocSwArch/blob/main/img/CnC_DataAccess.png)
 
-- **RDBMS (for application data)**
+- **Application Data RDBMS**
   - The relational database is used to store application data. This component is called by the Connector component, or directly in case of Reservation Management System, by SQL queries. 
 
 - **Document Menegement System**
@@ -58,5 +58,5 @@
 - **Equipment API**
   - The Equipment API is used in case when data are stored directly on the equipment. This component is called by the Connector by HTTP requests.
 
-- **RDBMS (for users data)**
+- **Central User Database**
   - The relational database is used to store users data. This component is called by SQL queries.
