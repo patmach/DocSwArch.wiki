@@ -2,9 +2,9 @@
 ## Overview ##
 - krátký okec o čem to je
 
-[PDF version](img/CnC.pdf)
+[PDF version](https://github.com/patmach/DocSwArch/blob/main/img/CnC.pdf)
 
-![Image description.](img/CnC.png)
+![Component and connector viewpoint](https://github.com/patmach/DocSwArch/blob/main/img/CnC.png)
 
 ## Data flow viewpoint ##
 ### Presentation ###

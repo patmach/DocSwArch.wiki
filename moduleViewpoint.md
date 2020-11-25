@@ -1,7 +1,4 @@
 # Module viewpoint #
-## Overview ##
-- krátký okec o čem to je
-
 ## Decomposition viewpoint ##
 ### Presentation ###
 
@@ -63,10 +60,9 @@ For greater clarity, we split the usage viewpoint into three more detailed parts
 
 ### Equipment ###
 
-[PDF version](img/EquipmentUsageViewpoint.pdf)
+[PDF version](https://github.com/patmach/DocSwArch/blob/main/img/EquipmentUsageViewpoint.pdf)
 
-[[https://github.com/patmach/DocSwArch/tree/main/viewpoints/img/EquipmentUsageViewpoint.png|alt=EquipmentUsageViewpoint]]
-![Image description.](img/EquipmentUsageViewpoint.png)
+![Equipment usage viewpoint diagram](https://github.com/patmach/DocSwArch/blob/main/img/EquipmentUsageViewpoint.png)
 
 - This viewpoint shows dependencies among modules used when the user wants to get data related to the equipment:
   - UI module has following submodules:
@@ -105,9 +101,9 @@ For greater clarity, we split the usage viewpoint into three more detailed parts
 
 ### Reservation ###
 
-[PDF version](img/ReservationUsageViewpoint.pdf)
+[PDF version](https://github.com/patmach/DocSwArch/blob/main/img/ReservationUsageViewpoint.pdf)
 
-![Image description.](img/ReservationUsageViewpoint.png)
+![Reservaiton usage viewpoint diagram](https://github.com/patmach/DocSwArch/blob/main/img/ReservationUsageViewpoint.png)
               
 - This viewpoint shows dependencies among modules used when the user wants to get data related to the reservations:
   - UI module has following submodules:
@@ -145,9 +141,9 @@ For greater clarity, we split the usage viewpoint into three more detailed parts
 
 ### Examination ###
 
-[PDF version](img/ExaminationUsageViewpoint.pdf)
+[PDF version](https://github.com/patmach/DocSwArch/blob/main/img/ExaminationUsageViewpoint.pdf)
 
-![Image description.](img/ExaminationUsageViewpoint.png)
+![Examination usage viewpoint diagram](https://github.com/patmach/DocSwArch/blob/main/img/ExaminationUsageViewpoint.png)
 
 - This viewpoint shows dependencies among modules used when the user wants to get data related to the examinations:
     - UI module has following submodules:

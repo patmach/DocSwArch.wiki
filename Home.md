@@ -1,9 +1,9 @@
 # Documentation #
 ## Roadmap ##
-1. [System overview](https://github.com/patmach/DocSwArch/wiki#equipment-monitoring-system-overview)
-2. [Viewpoints](https://github.com/patmach/DocSwArch/wiki#viewpoints)
-    1. [Modules](https://github.com/patmach/DocSwArch/wiki/moduleViewpoint)
-    2. [Component-and-Connector](https://github.com/patmach/DocSwArch/wiki/cacViewpoint)
+1. [System overview](#equipment-monitoring-system-overview)
+2. [Viewpoints](#viewpoints)
+    1. [Modules](moduleViewpoint.md)
+    2. [Component-and-Connector](cacViewpoint.md)
 
 ## Equipment Monitoring System overview ##
 ### Purposes of the system ###
@@ -47,7 +47,7 @@ Already fetched information such as examination results are always stored in the
 - popis toho, jak jsou dokumentované (opět si nejsem jistý, jak moc je to tu nutné)
 
 ### Module viewpoint ###
-[Module viewpoint](viewpoints/moduleViewpoint.md)
+[Module viewpoint](moduleViewpoint.md)
 
 ### Component and connector viewpoint ###
-[Component and connector viewpoint](viewpoints/cacViewpoint.md)
+[Component and connector viewpoint](cacViewpoint.md)
