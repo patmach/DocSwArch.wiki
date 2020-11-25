@@ -2,8 +2,8 @@
 ## Roadmap ##
 1. [System overview](#equipment-monitoring-system-overview)
 2. [Viewpoints](#viewpoints)
-    1. [Modules](moduleViewpoint)
-    2. [Component-and-Connector](cacViewpoint)
+    1. [Module viewpoint](moduleViewpoint)
+    2. [Component-and-Connector viewpoint](cacViewpoint)
 
 ## Equipment Monitoring System overview ##
 ### Purposes of the system ###
@@ -16,7 +16,7 @@ Monitoring system allows to ease  identify, tracking and monitoring equipment an
 -  ***Equipment detail*** - further details about medical device such as location and its state are available for the system users.
 - ***Reservation system*** - any medical device can be reserved in different time slots, each device has chronological list of reservations shown in the device detail.
 - ***Examination history*** - the system maintains history of all examination results made on tracked medical device and makes it available to the user as part of the device detail.
- - ***Authorization levels*** - user access to medical devices must be authorized
+ - ***Authorization levels*** - user access to medical devices must be authorized.
  
 ### Stakeholders/users ###
 Following people are directly or indirectly involved in this system:
@@ -42,10 +42,6 @@ System uses the hospital's central user database for authentication and authoriz
 Already fetched information such as examination results are always stored in the system database, but in case of database problems, direct communication with devices over network is used to get the required information. Works also vice-versa if devices are not reachable.
 
 ## Viewpoints ##
-### Documentation of viewpoints ###
-- v této dokumentaci se zaměřujeme na dva viewpointy - Module a C-and-C
-- popis toho, jak jsou dokumentované (opět si nejsem jistý, jak moc je to tu nutné)
-
 ### Module viewpoint ###
 [Module viewpoint](moduleViewpoint)
 
