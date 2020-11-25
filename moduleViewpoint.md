@@ -20,7 +20,7 @@ Presentation submodule contains different views user would want to see when usin
 ### Domain ###
 This module processes the requests from users, performs database updates and creates responses for users.
 
-It is divided to **Services** and **Model** sumbodules: 
+It is divided to **Services** and **Model** submodules: 
 - **Model** is used as a structure for an easy access to data for **Services** 
 - It has the following submodules: 
   - **Equipment** - represents the current state of equipment 
@@ -31,12 +31,12 @@ It is divided to **Services** and **Model** sumbodules:
 - It consists of: 
   - **Authorization** **service** - it is used by every other service to authorize and authenticate the user who performs the request 
   - **Equipment** **services**: 
-    - **Equipmnent** **API** - handles the connection to the **Presentation** 
+    - **Equipment** **API** - handles the connection to the **Presentation** 
     - **List** **equipments** 
     - **Get actual state** 
     - **Get detail** **information** 
   - **Reservation** **services**
-  - **Reservation** **API** - handles the connection to the **Presentation** 
+    - **Reservation** **API** - handles the connection to the **Presentation** 
     - **Show** 
     - **Create** 
   - **Examination** **services**
@@ -45,12 +45,12 @@ It is divided to **Services** and **Model** sumbodules:
     - **Get examination detail** 
 
 ### Data Providers ###
-Thismodule is divided into two submodules named **Data Access** and **Data Sources**:
-  - **Data Access** submodule contains APIs that are used to comunicate with Data Sources submodule, namely: 
-  - Reservation gateway - allows to handle data about reservations 
-  - Equipment gateway - allows to handle data about equipments 
-  - Examination gateway - allows to handle data about examinations 
-  - User gateway - is used to authenticate user 
+This module is divided into two submodules named **Data Access** and **Data Sources**:
+  - **Data Access** submodule contains APIs that are used to communicate with Data Sources submodule, namely: 
+      - Reservation gateway - allows to handle data about reservations 
+      - Equipment gateway - allows to handle data about equipments 
+      - Examination gateway - allows to handle data about examinations 
+      - User gateway - is used to authenticate user 
 - **Data Sources** submodule is used to persist data and consists of: 
   - Application Data – database that is used to store application data 
   - User, Roles - database that is used to store data about users and their roles 
@@ -88,10 +88,10 @@ This part shows dependencies among modules used when the user wants to get data 
           - Model module, concretely:
           - Equipment submodule, which in turn uses:
             - Data Access module, concretely:
-            - Equpment gateway submodule, which then use either:
+            - Equipment gateway submodule, which then use either:
               - Database with Application data
               - Equipment API  
-              
+        
       - Equipment Services module use:
         - Authorization service module, which then uses:
           - Model module, concretely:
@@ -124,14 +124,14 @@ This part shows dependencies among modules used when the user wants to get data 
           - Data Access module, concretely:
           - Reservation gateway submodule, which then uses:
             - Database with Application data  
-            
+        
       - Create submodule uses (by reason of the reservations are created for specific users):
         - Model module, concretely:
         - User submodule, which in turn uses:
           - Data Access module, concretely:
           - User gateway submodule that then uses:
             - Database with Users and Roles  
-            
+        
       - Reservation Services module use:
         - Authorization service module, which then uses:
           - Model module, concretely:
@@ -168,7 +168,7 @@ This part shows dependencies among modules used when the user wants to get data 
             or "is-allowed-to-use":
               - Examination gateway (in the case when data are not found in the database), which then uses: 
                 - Equipment API  
-              
+          
       - Examination Services module use:
         - Authorization service module, which then uses:
           - Model module, concretely:
