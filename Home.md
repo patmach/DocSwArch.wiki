@@ -2,8 +2,8 @@
 ## Roadmap ##
 1. [System overview](#equipment-monitoring-system-overview)
 2. [Viewpoints](#viewpoints)
-    1. [Modules](moduleViewpoint.md)
-    2. [Component-and-Connector](cacViewpoint.md)
+    1. [Modules](moduleViewpoint)
+    2. [Component-and-Connector](cacViewpoint)
 
 ## Equipment Monitoring System overview ##
 ### Purposes of the system ###
@@ -47,7 +47,7 @@ Already fetched information such as examination results are always stored in the
 - popis toho, jak jsou dokumentované (opět si nejsem jistý, jak moc je to tu nutné)
 
 ### Module viewpoint ###
-[Module viewpoint](moduleViewpoint.md)
+[Module viewpoint](moduleViewpoint)
 
 ### Component and connector viewpoint ###
-[Component and connector viewpoint](cacViewpoint.md)
+[Component and connector viewpoint](cacViewpoint)
