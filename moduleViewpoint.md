@@ -1,16 +1,21 @@
 # Module viewpoint #
 ## Decomposition viewpoint ##
+### Overview ###
+[PDF version](https://github.com/patmach/DocSwArch/blob/main/img/ModuleDecomposition.pdf)
+
+![Equipment usage viewpoint diagram](https://github.com/patmach/DocSwArch/blob/main/img/ModuleDecomposition.png)
+
 ### Presentation ###
 Presentation submodule contains different views user would want to see when using this application: 
 - **List of equipments** 
 - **Equipment detail** 
 - **List of reservations** on specified equipment 
 - **Create reservations** 
-  - user needs API for creating new reservation.
+  - user needs API for creating new reservation
 - **List of examinations** on specified equipment 
 - **Examination Detail** 
 - **Authentication** 
-  - user needs to authenticate himself to have access to the views above.
+  - user needs to authenticate himself to have access to the views above
 
 ### Domain ###
 This module processes the requests from users, performs database updates and creates responses for users.
