@@ -73,7 +73,7 @@ This part shows dependencies among modules used when the user wants to get data 
   - List of reservations
   - List of examinations  
   
-  - Equipment detail submodule is-allowed-to-use submodules:
+  - Equipment detail submodule is-allowed-to-use following submodules:
     - List of reservations
     - List of examinations  
     
@@ -88,11 +88,11 @@ This part shows dependencies among modules used when the user wants to get data 
           - Model module, concretely:
           - Equipment submodule, which in turn uses:
             - Data Access module, concretely:
-            - Equpment gateway submodule, which then use:
+            - Equpment gateway submodule, which then use either:
               - Database with Application data
               - Equipment API  
               
-      - Equipment Services use:
+      - Equipment Services module use:
         - Authorization service module, which then uses:
           - Model module, concretely:
           - User submodule, which in turn uses:
@@ -132,7 +132,7 @@ This part shows dependencies among modules used when the user wants to get data 
           - User gateway submodule that then uses:
             - Database with Users and Roles  
             
-      - Reservation Services use:
+      - Reservation Services module use:
         - Authorization service module, which then uses:
           - Model module, concretely:
           - User submodule that then uses:
@@ -169,7 +169,7 @@ This part shows dependencies among modules used when the user wants to get data 
               - Examination gateway (in the case when data are not found in the database), which then uses: 
                 - Equipment API  
               
-      - Examination Services use:
+      - Examination Services module use:
         - Authorization service module, which then uses:
           - Model module, concretely:
           - User submodule, which in turn uses:
