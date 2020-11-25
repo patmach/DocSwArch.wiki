@@ -29,7 +29,7 @@
 
 ![Domain part of C&C viewpoint](https://github.com/patmach/DocSwArch/blob/main/img/CnC_Domain.png)
 
-- **User API Gateway**
+- **HTTP Connector**
   - Accepts user request and translates them from JSON to function calls on **Data service**. Then encodes the response back to JSON and sends it to the client application.
 
 - **Data service**
